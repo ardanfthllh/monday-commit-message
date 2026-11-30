@@ -16,7 +16,9 @@ Why this line fits the judge's brief
 
 Gate note: the grader mounts /output, so this program never removes
 that folder — it only creates it if needed (os.makedirs with
-exist_ok=True) and overwrites entry.txt inside it.
+exist_ok=True) and overwrites entry.txt inside it. The gate is a sealed
+scorer: entry.txt must be UTF-8 text of 1 to 200 characters, not only
+whitespace; anything else scores Valid 0 and never reaches the judge.
 Verified locally 2026-11-30 in this session: OUTPUT_DIR=/tmp/out-commit-verify
 python3 main.py wrote entry.txt with exactly the 111-char line, 1 line,
 inside the 1-200 char gate.
